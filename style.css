@@ -1,0 +1,1136 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #080610, #1B1035, #32145C);
+    scroll-behavior: smooth;
+    background-attachment: fixed;
+}
+
+.pagina-inicial .conteudo h1{
+    color: white;
+}
+
+#menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+    pointer-events: none; /* deixa o espaço vazio ao redor passar o clique */
+}
+
+#menu nav {
+    position: relative;
+    top: 20px;
+    right: 20px;
+    pointer-events: auto; /* garante que os links dentro do nav sejam clicáveis */
+    z-index: 9999;
+    
+}
+
+#menu nav a {
+    position: relative;
+    z-index: 10000;
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#menu nav a:hover{
+    color: #633bbc;
+}
+.pagina-sobre-mim .sobre_mim{
+     padding: 40px;
+    text-align: center;
+}
+
+.pagina-sobre-mim .texto-sobre-mim{
+    position: absolute;
+    top: 200px;
+    left: 600px;
+
+    width: 1100px;
+    height: 400px;
+    margin: auto;
+    padding: 40px;
+    background: #101625;
+    border-radius: 15px;
+    border: 1px solid #7657FF;
+    background: #101625;
+    border-radius: 15px;
+}
+
+.pagina-sobre-mim .texto-sobre-mim h1{
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+    background: linear-gradient(90deg, #f3f0ff 0%, #b794f4 50%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+}
+
+.pagina-sobre-mim .texto-sobre-mim p {
+    color: #cbd5e1; 
+    font-size: 1.05rem;
+    line-height: 1.7; 
+    margin-bottom: 18px;
+}
+
+.pagina-sobre-mim .Card{
+    position: absolute;
+    top: 50px;
+    left: 30px;
+
+    width: 400px;
+    height: 800px;
+    margin: auto;
+    padding: 40px;
+    background: #101625;
+    border-radius: 15px;
+    border: 1px solid #7657FF;
+    background: #101625;
+    border-radius: 15px;
+}
+
+.pagina-sobre-mim .Card img{
+    width: 150px;
+    height: 150px; 
+    object-fit: cover; 
+    border-radius: 50%; 
+    border: 1px solid #7657FF;
+}   
+
+.pagina-sobre-mim .Card p {
+    font-size: 20px ;
+    color: white;   
+}
+
+.Habilidades-titulo {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    padding-top: 30px;
+    box-sizing: border-box;
+
+}
+.Habilidades-titulo h1{
+    
+    color: white;
+    font-size: 60px;
+    margin: 10;
+
+}
+
+.Habilidades-titulo h3{
+    color: #94A3B8;
+    font-size: 25px;
+
+}
+
+.Habilidades-Python{
+    position: absolute;
+    top: 300px;
+    left: 70px;
+
+    width: 450px;
+    height: 150px;
+    margin: auto;
+    padding: 40px;
+    background: #101625;
+    border-radius: 15px;
+    border: 1px solid #7657FF;
+    background: #101625;
+    border-radius: 15px;
+}
+
+.Habilidade-python img{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    width: 120px;
+    height: 120px; 
+    object-fit: contain;
+    border-radius: 50%; 
+    border: 1px solid #7657FF;
+
+}
+
+.Habilidade-python h1{
+    position:absolute;
+    top: 0px;
+    left: 150px;
+
+    color: white;
+    font-size: 60px;
+}
+
+.Barra-python{
+    position: absolute;
+    top: 150px;
+    left: 15px;
+
+    width: 500px;
+    height: 20px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+
+}
+
+.barra-prenchida-python{
+    height: 100%;
+    background-color: purple; 
+    color: white;
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Habilidades-html{
+    position: absolute;
+    top: 300px;
+    left: 700px;
+
+    width: 450px;
+    height: 150px;
+    margin: auto;
+    padding: 40px;
+    background: #101625;
+    border-radius: 15px;
+    border: 1px solid #7657FF;
+    background: #101625;
+    border-radius: 15px;
+}
+
+.habilidade-html img{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    width: 120px;
+    height: 120px; 
+    object-fit: cover;
+    border-radius: 50%; 
+    border: 1px solid #7657FF;
+}
+
+.habilidade-html h1{
+    position: absolute;
+    top: 0px;
+    left: 150px;
+    color:white;
+    font-size: 60px;
+
+}
+
+.Barra-HTML{
+    position: absolute;
+    top: 150px;
+    left: 15px;
+
+    width: 500px;
+    height: 20px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+
+}
+
+.barra-prenchida-HTML{
+    height: 100%;
+    background-color: purple;
+    color: white;
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.habilidades-C{
+    position: absolute;
+    top: 300px;
+    left: 1300px;
+
+    width: 450px;
+    height: 150px;
+    margin: auto;
+    padding: 40px;
+    background: #101625;
+    border-radius: 15px;
+    border: 1px solid #7657FF;
+    background: #101625;
+    border-radius: 15px;
+}
+
+.habilidade-C img{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    width: 120px;
+    height: 120px; 
+    object-fit: contain;
+    border-radius: 50%; 
+    border: 1px solid #7657FF;
+}
+
+.habilidade-C h1{
+    position:absolute;
+    top: 0px;
+    left: 150px;
+
+    color: white;
+    font-size: 60px;
+}
+
+.Barra-C{
+    position: absolute;
+    top: 150px;
+    left: 15px;
+
+    width: 500px;
+    height: 20px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+
+}
+
+.barra-prenchida-C{
+    height: 100%;
+    background-color: purple;
+    color: white;
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Habilidades-unreal{
+    position: absolute;
+    top: 650px;
+    left: 70px;
+
+    width: 450px;
+    height: 150px; 
+    margin: auto;
+    padding: 40px;
+    background: #101625;
+    border-radius: 15px;
+    border: 1px solid #7657FF;
+    background: #101625;
+    border-radius: 15px;
+}
+
+.Habilidade-unreal img{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    width: 120px;
+    height: 120px; 
+    object-fit: contain;
+    border-radius: 50%; 
+    border: 1px solid #7657FF;
+
+}
+
+.Habilidade-unreal h1{
+    position:absolute;
+    top: 0px;
+    left: 150px;
+
+    color: white;
+    font-size: 60px;
+}
+
+.Barra-unreal{
+    position: absolute;
+    top: 150px;
+    left: 15px;
+
+    width: 500px;
+    height: 20px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+
+}
+.barra-prenchida-unreal{
+    height: 100%;
+    background-color: purple;
+    color: white;
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Habilidades-css{
+    position: absolute;
+    top: 650px;
+    left: 700px;
+
+    width: 450px;
+    height: 150px;
+    margin: auto;
+    padding: 40px;
+    background: #101625;
+    border-radius: 15px;
+    border: 1px solid #7657FF;
+    background: #101625;
+    border-radius: 15px;
+}
+
+.Habilidade-css img{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    width: 120px;
+    height: 120px; 
+    object-fit: contain;
+    border-radius: 50%; 
+    border: 1px solid #7657FF;
+
+}
+
+.Habilidade-css h1{
+    position:absolute;
+    top: 0px;
+    left: 150px;
+
+    color: white;
+    font-size: 60px;
+}
+
+.Barra-CSS{
+    position: absolute;
+    top: 150px;
+    left: 15px;
+
+    width: 500px;
+    height: 20px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+
+}
+
+.barra-prenchida-CSS{
+    height: 100%;
+    background-color: purple;
+    color: white;
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Barra-Git{
+    position: absolute;
+    top: 150px;
+    left: 15px;
+
+    width: 500px;
+    height: 20px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+
+}
+
+.barra-prenchida-Git{
+    height: 100%;
+    background-color: purple;
+    color: white;
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Habilidades-Git{
+    position: absolute;
+    top: 0px;
+    left: 600px;
+
+    width: 450px;
+    height: 150px; 
+    margin: auto;
+    padding: 40px;
+    background: #101625;
+    border-radius: 15px;
+    border: 1px solid #7657FF;
+    background: #101625;
+    border-radius: 15px;
+}
+
+.Habilidade-Git img{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    width: 120px;
+    height: 120px; 
+    object-fit: contain;
+    border-radius: 50%; 
+    border: 1px solid #7657FF;
+
+}
+
+.Habilidade-Git h1{
+    position:absolute;
+    top: 0px;
+    left: 150px;
+
+    color: white;
+    font-size: 60px;
+}
+.animaçao-inicial{
+    min-height: 500px;
+    width: 100%;
+    display: grid;
+    place-items: center;
+    position: relative;
+    top: auto;
+    left: auto;
+    box-sizing: border-box;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+
+}
+
+.conteudo-hero{
+    width: 720px;
+    max-width: 90vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+h1.anim-texto-h1{
+    font-size: 25px;
+    font-weight: 400;
+    opacity: 1;
+    transform: translateY(0);
+    text-decoration: none;
+    color: #a78bfa;
+    text-transform: uppercase;
+    
+}
+
+
+.animaçao-inicial.is-visible .anim-texto-h1 h1 {
+    font-size: 20px;
+    font-weight: 400;
+    color: #a78bfa;
+    transition-delay: 0.15s;
+    line-height: 1.1;
+    margin-bottom: 0.8rem;
+
+
+}
+
+.animaçao-inicial.is-visible .anim-texto-p{
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #cbd5e1;
+    margin-bottom: 0.8rem;
+    transition-delay: 0.3s;
+    text-align: center;
+}
+
+.animaçao-inicial p{
+    font-size: 50px;
+}
+
+.Botoes{
+    display: flex;
+    gap: 12px;
+}
+
+.botao-ver-projetos {
+  display: flex;
+  margin-top: 1.5rem;
+  padding: 10px;
+  border-radius: 8px;
+  background: #8b5cf6;
+  color:white;
+  font-weight: 600;
+  text-decoration: none;
+}
+.botao-entrar-em-contato{
+  display: flex;
+  margin-top: 1.5rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: 8px;
+  background: #8b5cf6;
+  color:white;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#texto-digitando {
+  color: #a78bfa; 
+  font-weight: 600;
+  border-right: 3px solid #a78bfa;
+  padding-right: 4px;
+  animation: piscarCursor 0.75s step-end infinite;
+}
+
+@keyframes piscarCursor {
+  from, to { border-color: transparent; }
+  50% { border-color: #a78bfa; }
+}
+
+
+.subtitulo{
+    width: 100%;
+    min-height: 50px;
+    text-align: center;
+}
+
+
+.hobby {
+    min-height: 100vh;
+    padding: 70px 35px;
+    background: linear-gradient(
+        135deg,
+        #100d20,
+        #241044,
+        #32105a
+    );
+    font-family: Arial, sans-serif;
+}
+
+.conteudo-hobby {
+    max-width: 1500px;
+    margin: auto;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 45px;
+    color: white;
+}
+
+.titulo-secao h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.titulo-secao p {
+    color: #c5c5d5;
+    font-size: 18px;
+}
+
+.cards-hobby {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+}
+
+.card {
+    background: #101927;
+    border: 1px solid #7952e8;
+    border-radius: 19px;
+    padding: 40px;
+    min-height: 350px;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px #7c3aed30;
+}
+
+.icone {
+    font-size: 48px;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.card h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #cbd2df;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.card a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 1px solid #7952e8;
+    border-radius: 30px;
+    padding: 10px 24px;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: #7952e8;
+}
+
+
+.pagina-hobby h1{
+    color: white;
+}
+
+.pagina-projetos h1{
+    text-align: center;
+    margin-top: 50px;
+    color: white;
+}
+
+.pagina-contato h1 {
+    margin-top: 50px;
+    text-align: center;
+    color: white;
+}
+
+.botao-ver-projetos:hover{
+    transform: translateY(-5px);
+    background-color: #633bbc;
+}
+
+.botao-entrar-em-contato:hover{
+    transform: translateY(-5px);
+    background-color: #633bbc;
+}
+
+
+.Botao-Cv{
+    border-radius: 40px;
+    background-color: #7657FF;
+    margin: 40px;
+    padding: 10px;
+    border-color: white;
+
+}
+
+.Botao-Cv a{
+    color: white;
+    text-decoration: none;
+    padding: 110px;
+
+}
+
+.Botao-Cv:hover{
+    background-color: #633bbc;
+}
+
+.Conteudo-Projetos{
+    max-width: 960px;
+    margin: 40px auto 0;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.Caixa-Projetos{
+    width: 500px;
+    height: 250px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+.Caixa-Portifolio{
+  background: linear-gradient(180deg, #130a24 0%, #0c0517 100%);
+  border: 1px solid #7657FF;
+  border-radius: 12px;
+  padding: 0px 20px;
+  text-align: left;
+  display: grid;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.tags-portifolio{
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tag{
+  background-color: #20133b;
+  border: 1px solid #4a2f7a;
+  color: #a78bfa;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.Caixa-Filtros{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.Botoes-Filtros{
+    background: transparent;
+    border: 1px solid #3d2766;
+    color: #a0a0b8;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.Conteudo-Projetos h2{
+
+    color: #94A3B8;
+}
+
+.Conteudo-Projetos a{
+    color: white;
+}
+
+.Caixa-Portifolio h3{
+
+    color: white;
+}
+
+.Caixa-Portifolio p{
+    color: white;
+}
+
+.botao-ver-projeto a{
+    background-color: #8b5cf6;
+    border-radius: 40px;
+    display: grid;
+    margin: 40px;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+.botao-ver-projeto a:hover{
+    transform: translateY(-5px);
+    background-color: #7657FF;
+}
+
+.tags-portifolio span:hover{
+    background-color: #7657FF;
+}
+
+.tags-portifolio span{
+    color: white;
+}
+.Caixa-Filtros a:hover{
+
+    background-color: #7657FF;
+}
+
+.Caixa-Dados{
+    margin-top: 20px;
+    display: grid;
+    gap: 50px;
+    align-items: start;
+    grid-template-columns: minmax(320px, 420px) minmax(0,1fr) ;
+
+}
+
+.cartao-de-informacao{
+    height: auto;
+    background-color: #101927;
+    display: grid;
+    border: 1px solid #5538ee;
+    border-radius: 8px ;
+    padding: 24px;
+    border-color: #5538ee;
+    text-align: left;
+    flex-direction: column;
+    gap: 20px;
+    display: grid;
+    
+    
+
+}
+
+.cartao-de-informacao h2{
+    font-size: 30px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: white;
+
+}
+
+.cartao-de-informacao p{
+    font-size:20px;
+    color:white;
+    margin-bottom: 10px;
+
+}
+
+.Cartao-dados strong{
+    color: white;
+
+}
+
+.Caixa-mandar-mensagem{
+    width: 1350px    ;
+    height: auto;
+    flex: 1;
+    background-color: #101625;
+    border: 1px solid #5538ee; 
+    border-radius: 8px;
+    padding: 20px;
+    box-sizing: border-box;
+    border-color: #5538ee;
+    display: grid;
+    flex-direction: column;
+}
+
+.Caixa-mandar-mensagem h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: white;
+    text-align: left;
+    margin: 0;
+    margin-top: 0;
+    gap: 5px;
+}
+
+.Formulario{
+    margin-bottom: 0px;
+    position: relative;
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+
+}
+
+.Formulario label{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: white;
+
+}
+
+.Formulario input, .Formulario textarea{
+    width: 100%;
+    background-color: #101927;
+    border: 1px solid #4a2f7a;
+    border-radius: 8px;
+    padding: 10px;
+    color: white;
+    font-size: 20px;
+    outline: none;
+    transition: border-color 0.2s;
+
+}
+
+.Formulario input:focus, .Formulario textarea:focus{
+    border-color: #5538ee;
+}
+
+.Formulario input::placeholder, .Formulario textarea::placeholder{
+    color: #4b5563;
+
+}
+
+.Formulario textarea{
+    height: 120px;
+    resize: none;
+}
+
+.Botao-enviar-mensagem{
+    background-color: mediumslateblue;
+    border-radius: 40px;
+    display: grid;
+    margin: 40px;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.Botao-enviar-mensagem a{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+.Botao-enviar-mensagem:hover{
+    background-color: #7657FF;
+    transform: translateY(-5px);
+}
+
+.Telefone img{
+    display: grid;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.Telefone p{
+    margin: 0;
+}
+
+.Telefone{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.E-mail{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.E-mail img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.E-mail p {
+    margin: 0;
+}
+
+.Linkedin{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+
+.Linkedin img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.Linkedin a {
+    color: white;
+    font-size: 20px;
+    margin: 0;
+    text-decoration: none;
+}
+
+.Icon-Linkedin img:hover{
+    border: 1px solid mediumslateblue;
+}
+
+.Icon-Email img:hover{
+    border: 1px solid mediumslateblue;
+}
+.Icon-Telefone img:hover{
+    border: 1px solid mediumslateblue;
+}
+
+.habilidade-html p{
+    color: #94A3B8;
+    position: absolute;
+    top: 170px;
+
+}
+
+
+
+.Habilidade-python p {
+    color: #94A3B8;
+    position: absolute;
+    top: 170px;
+}
+
+.habilidade-C p {
+    color: #94A3B8;
+    position: absolute;
+    top: 170px;
+}
+
+.Habilidade-unreal p {
+    color: #94A3B8;
+    position: absolute;
+    top: 170px;
+}
+
+.Habilidade-css p{
+    color: #94A3B8;
+    position: absolute;
+    top: 170px;
+}
+
+.pagina-contato h3{
+    color: #94A3B8;
+    text-align: left;
+    padding: auto;
+    margin: 0;
+    font-size: 15px;
+
+}
+
+.pagina-contato h4 {
+    color: #94A3B8;
+    text-align: left;
+    font-size: 20px;
+    margin: 5;
+}
+.divisor {
+    border: 0;
+    height: 1px;
+    background-color: mediumslateblue;
+    margin: 10px;
+}
+
+.Git img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+
+}
+.Git{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.Git a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 0 ;
+}
+
+.Git img:hover{
+    border: 1px solid mediumslateblue;
+}
+

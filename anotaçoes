@@ -1,0 +1,26 @@
+<a href="projetos.html" class="botao-ver-projetos"> Ver Projetos</a>
+            <a href="contato.html" class="botao-entrar-em-contato">Entrar Em Contato</a>
+
+
+
+
+.botao-ver-projetos {
+  display: flex;
+  margin-top: 1.5rem;
+  padding: 10px;
+  border-radius: 8px;
+  background: #8b5cf6;
+  color:white;
+  font-weight: 600;
+  text-decoration: none;
+}
+.botao-entrar-em-contato{
+  display: flex;
+  margin-top: 1.5rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: 8px;
+  background: #8b5cf6;
+  color:white;
+  font-weight: 600;
+  text-decoration: none;
+}
