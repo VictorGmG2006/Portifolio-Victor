@@ -1134,3 +1134,407 @@ h1.anim-texto-h1{
     border: 1px solid mediumslateblue;
 }
 
+
+/* RESPONSIVIDADE - PÁGINA INICIAL */
+
+/* TABLETS */
+@media (max-width: 1024px) {
+
+    body.pagina-inicial .conteudo-hero {
+        width: 90%;
+    }
+
+    body.pagina-inicial .Botoes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+/* CELULARES */
+@media (max-width: 768px) {
+
+    body.pagina-inicial .animaçao-inicial {
+        min-height: 80vh;
+        padding: 30px 15px;
+    }
+
+    body.pagina-inicial .conteudo-hero {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    body.pagina-inicial h1.anim-texto-h1 {
+        font-size: 22px;
+    }
+
+    body.pagina-inicial .animaçao-inicial p {
+        font-size: 36px;
+    }
+
+    body.pagina-inicial .subtitulo {
+        font-size: 18px;
+        min-height: 60px;
+    }
+
+    body.pagina-inicial .Botoes {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    body.pagina-inicial .Botoes a {
+        justify-content: center;
+        width: 90%;
+        max-width: 280px;
+    }
+
+}
+
+
+/* MENU RESPONSIVO */
+
+/* COMPUTADORES E NOTEBOOKS */
+#menu .conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 25px;
+}
+
+#menu .conteudo nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#menu .conteudo nav a {
+    margin: 5px;
+}
+
+/* CELULARES */
+@media (max-width: 768px) {
+
+    #menu .conteudo {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 10px;
+    }
+
+    #menu .conteudo nav {
+        justify-content: center;
+        gap: 5px;
+    }
+
+    #menu .conteudo nav a {
+        font-size: 13px;
+        margin: 4px;
+    }
+
+}
+
+
+/* =================================
+   HABILIDADES - DESIGN RESPONSIVO
+================================= */
+
+.Pagina-Habilidades {
+    min-height: 100vh;
+}
+
+/* TÍTULO */
+
+.Pagina-Habilidades .Habilidades-titulo {
+    position: relative;
+    padding: 110px 20px 30px;
+    text-align: center;
+    width: 100%;
+}
+
+.Pagina-Habilidades .Habilidades-titulo h1 {
+    color: white;
+    font-size: clamp(30px, 4vw, 50px);
+    margin-bottom: 10px;
+}
+
+.Pagina-Habilidades .Habilidades-titulo h3 {
+    color: #94A3B8;
+    font-size: clamp(15px, 2vw, 20px);
+}
+
+/* GRADE DE HABILIDADES */
+
+.Pagina-Habilidades .grade-habilidades {
+    width: min(1200px, 92%);
+    margin: 20px auto 60px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* CARTÕES */
+
+.Pagina-Habilidades .grade-habilidades > section {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    padding: 25px;
+    box-sizing: border-box;
+    background: #101625;
+    border: 1px solid #7657FF;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.Pagina-Habilidades .grade-habilidades > section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #7657FF30;
+}
+
+/* CONTEÚDO INTERNO */
+
+.Pagina-Habilidades .grade-habilidades > section > div {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 15px;
+    row-gap: 8px;
+}
+
+/* IMAGENS */
+
+.Pagina-Habilidades .grade-habilidades img {
+    position: static;
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border: none;
+    border-radius: 8px;
+}
+
+/* TÍTULOS */
+
+.Pagina-Habilidades .grade-habilidades h1 {
+    position: static;
+    grid-column: 2;
+    color: white;
+    font-size: clamp(20px, 2vw, 27px);
+    margin: 0;
+}
+
+/* DESCRIÇÃO */
+
+.Pagina-Habilidades .grade-habilidades p {
+    position: static;
+    grid-column: 2;
+    color: #94A3B8;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* BARRAS DE PROGRESSO */
+
+.Pagina-Habilidades .grade-habilidades [class^="Barra-"] {
+    position: static;
+    grid-column: 1 / -1;
+    width: 100%;
+    height: 16px;
+    margin-top: 15px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.Pagina-Habilidades .grade-habilidades [class^="barra-prenchida-"] {
+    height: 100%;
+    color: white;
+    background-color: purple;
+    font-size: 11px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+
+    .Pagina-Habilidades .grade-habilidades {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .Pagina-Habilidades .Habilidades-titulo {
+        padding-top: 120px;
+    }
+
+    .Pagina-Habilidades .grade-habilidades {
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 18px;
+    }
+
+    .Pagina-Habilidades .grade-habilidades > section {
+        padding: 22px;
+    }
+
+}
+
+/* RESPONSIVIDADE - PÁGINA DE PROJETOS */
+
+.pagina-projetos .Conteudo-Projetos {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+    padding: 30px 0;
+    box-sizing: border-box;
+}
+
+.pagina-projetos .Caixa-Filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.pagina-projetos .Caixa-Projetos {
+    width: min(1100px, 90%);
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    box-sizing: border-box;
+}
+
+.pagina-projetos .Caixa-Portifolio {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    box-sizing: border-box;
+}
+
+/* TABLETS */
+@media (max-width: 1024px) {
+    .pagina-projetos .Caixa-Projetos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+    .pagina-projetos .Conteudo-Projetos {
+        padding: 20px 0;
+    }
+
+    .pagina-projetos .Conteudo-Projetos h2 {
+        font-size: 20px;
+    }
+
+    .pagina-projetos .Caixa-Projetos {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-projetos .Caixa-Filtros {
+        justify-content: center;
+    }
+
+    .pagina-projetos .Caixa-Portifolio {
+        padding: 20px;
+    }
+}
+
+
+/* RESPONSIVIDADE - PÁGINA HOBBY */
+
+.pagina-hobby .hobby {
+    width: 100%;
+    padding: 30px 0;
+    box-sizing: border-box;
+}
+
+.pagina-hobby .conteudo-hobby {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.pagina-hobby .titulo-secao {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.pagina-hobby .cards-hobby {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.pagina-hobby .card {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: 230px;
+    box-sizing: border-box;
+    padding: 25px;
+}
+
+/* ÍCONES */
+.pagina-hobby .icone {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* TABLETS */
+@media (max-width: 1024px) {
+    .pagina-hobby .cards-hobby {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+    .pagina-hobby .conteudo-hobby {
+        width: 90%;
+    }
+
+    .pagina-hobby .titulo-secao h2 {
+        font-size: 24px;
+    }
+
+    .pagina-hobby .titulo-secao p {
+        font-size: 14px;
+    }
+
+    .pagina-hobby .cards-hobby {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .pagina-hobby .card {
+        min-height: auto;
+        padding: 22px;
+    }
+}
+
