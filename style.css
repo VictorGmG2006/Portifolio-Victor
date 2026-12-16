@@ -1157,7 +1157,7 @@ h1.anim-texto-h1{
         left: 00px;
 
         width: 300px;
-        height: 210px;
+        height: 1000px;
         margin: auto;
         padding: 40px;
         background: #101625;
@@ -1198,12 +1198,253 @@ h1.anim-texto-h1{
 
     .pagina-sobre-mim .texto-sobre-mim p {
         color: #cbd5e1; 
-        font-size: 8px;
+        font-size: 20px;
         line-height: 1.5; 
-        margin-bottom: 18px;
+        margin-bottom: 8px;
         text-align: center;
 }
+    .Pagina-Habilidades header h1{
+        font-size: 25px;
+        margin: 0;
+    }
+    .Pagina-Habilidades header h3{
+        font-size: 20px;
+        padding: 30px;
+    }
+     .Habilidades-Python{
+        position: absolute;
+        top: 200px;
+        left: 00px;
 
-  
+        width: 300px;
+        height: 100px;
+        margin: auto;
+        padding: 40px;
+        background: #101625;
+        border-radius: 15px;
+        border: 1px solid #7657FF;
+        background: #101625;
+        border-radius: 15px;
+    }
+
+     .Habilidade-python h1{
+        font-size: 50px;
+    }
+     .Habilidade-python p {
+        position: absolute;
+        top: 85px;
+        left: 140px;
+
+        font-size: 20px;
+    }
+    .Barra-python {
+        position: absolute;
+        top: 150px;
+        left: 15px;
+
+        width: 350px;
+        height: 20px;
+        background-color: #e5e7eb;
+        border-radius: 999px;
+        overflow: hidden;
+    }
+
+    .Habilidades-html{
+        position: absolute;
+        top: 400px;
+        left: 00px;
+
+        width: 300px;
+        height: 100px;
+        margin: auto;
+        padding: 40px;
+        background: #101625;
+        border-radius: 15px;
+        border: 1px solid #7657FF;
+        background: #101625;
+        border-radius: 15px;
+    }
+    .habilidade-html h1 {
+        font-size: 50px;
+    }
+    .habilidade-html p {
+        position: absolute;
+        top: 80px;
+        left: 140px;
+
+        font-size: 20px;
+
+    }
+
+    .Barra-HTML {
+        position: absolute;
+        top: 150px;
+        left: 15px;
+
+        width: 350px;
+        height: 20px;
+        background-color: #e5e7eb;
+        border-radius: 999px;
+        overflow: hidden;
+    }
+
+    .Habilidades-unreal {
+        position: absolute;
+        top: 600px;
+        left: 00px;
+
+        width: 300px;
+        height: 100px;
+        margin: auto;
+        padding: 40px;
+        background: #101625;
+        border-radius: 15px;
+        border: 1px solid #7657FF;
+        background: #101625;
+        border-radius: 15px;
+    }
+
+    .Habilidade-unreal h1 {
+        font-size: 50px;
+
+    }
+    .Habilidade-unreal p {
+        position: absolute;
+        top: 80px;
+        left: 140px;
+
+        font-size: 20px;
+    }
+
+    .Barra-unreal{
+        position: absolute;
+        top: 150px;
+        left: 15px;
+
+        width: 350px;
+        height: 20px;
+        background-color: #e5e7eb;
+        border-radius: 999px;
+        overflow: hidden;
+    }
+
+    .habilidades-C {
+        position: absolute;
+        top: 800px;
+        left: 00px;
+
+        width: 300px;
+        height: 100px;
+        margin: auto;
+        padding: 40px;
+        background: #101625;
+        border-radius: 15px;
+        border: 1px solid #7657FF;
+        background: #101625;
+        border-radius: 15px;
+
+    }
+
+    .habilidade-C h1 {
+        font-size: 50px;
+
+    }
+    .habilidade-C p {
+        position: absolute;
+        top: 85px;
+        left: 140px;
+
+        font-size: 20px;
+    }
+
+    .Barra-C{
+        position: absolute;
+        top: 150px;
+        left: 15px;
+
+        width: 350px;
+        height: 20px;
+        background-color: #e5e7eb;
+        border-radius: 999px;
+        overflow: hidden;
+    }
+
+    .Habilidades-css{
+        position: absolute;
+        top: 1000px;
+        left: 00px;
+
+        width: 300px;
+        height: 100px;
+        margin: auto;
+        padding: 40px;
+        background: #101625;
+        border-radius: 15px;
+        border: 1px solid #7657FF;
+        background: #101625;
+        border-radius: 15px;
+    }
+    
+    .Habilidade-css h1{
+        font-size: 50px;
+
+    }
+    .Habilidade-css p {
+        position: absolute;
+        top: 85px;
+        left: 140px;
+
+        font-size: 20px;
+    }
+
+    .Barra-CSS{
+        position: absolute;
+        top: 150px;
+        left: 15px;
+
+        width: 350px;
+        height: 20px;
+        background-color: #e5e7eb;
+        border-radius: 999px;
+        overflow: hidden;
+    }
+
+    .Habilidades-Git{
+        position: absolute;
+        top: 200px;
+        left: 00px;
+
+        width: 300px;
+        height: 100px;
+        margin: auto;
+        padding: 40px;
+        background: #101625;
+        border-radius: 15px;
+        border: 1px solid #7657FF;
+        background: #101625;
+        border-radius: 15px;
+    }
+
+    .Habilidades-Git h1 {
+        font-size: 40px;
+    }
+
+    .Habilidades-Git p {
+        position: absolute;
+        top: 95px;
+    }
+
+    .Barra-Git{
+        position: absolute;
+        top: 150px;
+        left: 15px;
+
+        width: 350px;
+        height: 20px;
+        background-color: #e5e7eb;
+        border-radius: 999px;
+        overflow: hidden;
+    }
+    
 }
 
